@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "build": 1797606911,
-  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.5.0",
-  "checksum": "90cdad311b231e016d68ddfb2e97dc3291280201a555633108c0aa3eabf08304",
-  "notes": "Full-screen Adhan alerts (Unlocked & Lock Screen with ad banner slot), Silent-mode Adhan playback & custom Mosque icon, unified Settings page, refined Qibla yellow-to-green edge compass, and complete 8-language translations.",
-  "publishedAt": "2026-12-18T15:15:11Z",
+  "version": "1.5.1",
+  "build": 1797608635,
+  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.5.1",
+  "checksum": "c84513971438edce6c5b4c8211754e4c3520967913607afe08f6b7c017fb2771",
+  "notes": "Cleaned Qibla compass (removed inner arrow & center hub for unobstructed Moroccan star and Kaaba rim).",
+  "publishedAt": "2026-12-18T15:43:55Z",
   "minNativeVersion": "1.2.1"
 }
