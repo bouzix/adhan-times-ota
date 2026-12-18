@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-18T09:18:25.801Z",
+  "adhanVoices": [
+    {
+      "id": "makkah-classic",
+      "title": "Makkah (Al-Masjid al-Haram)",
+      "shortLabel": "Makkah (Classic Call to Prayer)",
+      "reciter": "Al-Masjid al-Haram • Classic Call",
+      "style": "Haramain Classic",
+      "durationLabel": "03:34",
+      "file": "./assets/audio/adhan-makkah.mp3",
+      "builtin": true
+    },
+    {
+      "id": "mishary-fajr",
+      "title": "Mishary Rashid Alafasy (Fajr)",
+      "shortLabel": "Mishary Alafasy (Maqam Hijaz)",
+      "reciter": "Sheikh Mishary Rashid Alafasy",
+      "style": "Maqam Hijaz • Fajr",
+      "durationLabel": "04:15",
+      "file": "./assets/audio/adhan-mishary.mp3",
+      "builtin": true
+    },
+    {
+      "id": "omar-hisham",
+      "title": "Omar Hisham Al Arabi (الأذان)",
+      "shortLabel": "Omar Hisham Al Arabi",
+      "reciter": "Sheikh Omar Hisham Al Arabi",
+      "style": "Soulful Melodic",
+      "durationLabel": "03:01",
+      "file": "./assets/audio/adhan-omar.mp3",
+      "builtin": true
+    }
+  ],
+  "duas": [
+    {
+      "id": "dua-after-adhan",
+      "title": "Dua After the Adhan",
+      "category": "Prayer",
+      "arabic": "اللَّهُمَّ رَبَّ هَٰذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+      "transliteration": "Allahumma Rabba hadhihid-da’watit-tammah, was-salatil-qa’imah, ati Muhammadanil-wasilata wal-fadilah, wab’athhu maqaman mahmudanil-ladhi wa’adtah.",
+      "translation": "O Allah, Lord of this perfect call and established prayer, grant Muhammad the intercession and favor, and raise him to the honored station You have promised him.",
+      "reference": "Sahih al-Bukhari 614",
+      "reciter": "",
+      "audioFile": "",
+      "builtin": true
+    },
+    {
+      "id": "dua-forgiveness",
+      "title": "Dua for Guidance & Mercy",
+      "category": "Daily",
+      "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "transliteration": "Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina adhaban-nar.",
+      "translation": "Our Lord, give us in this world good and in the Hereafter good, and protect us from the punishment of the Fire.",
+      "reference": "Surah Al-Baqarah 2:201",
+      "reciter": "",
+      "audioFile": "",
+      "builtin": true
+    }
+  ],
+  "verses": [
+    {
+      "id": "verse-nisa-103",
+      "arabic": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا",
+      "translation": "Indeed, prayer has been decreed upon the believers a decree of specified times.",
+      "reference": "Surah An-Nisa 4:103"
+    }
+  ]
+}
