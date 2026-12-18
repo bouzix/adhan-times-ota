@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
-  "build": 4,
-  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.1.1",
-  "notes": "Kaaba badge inside compass edge, always-on native compass sensor, real Google Maps Qibla preview, and live OTA updates.",
-  "publishedAt": "2026-12-18T06:35:00Z",
+  "version": "1.2.0",
+  "build": 6,
+  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.2.0",
+  "notes": "Custom launch loader, 3-step onboarding (8 languages with Arabic/Urdu RTL, permissions & Adhan voice picker), and cleaned Qibla screen without AR View.",
+  "publishedAt": "2026-12-18T08:28:00Z",
   "minNativeVersion": "1.1.1"
 }
