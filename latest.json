@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "build": 1797592367,
-  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.4.0",
-  "checksum": "a3c51a9db338f9e246546228814633f4af5e138dc7451c6b35f633efdecacd6e",
-  "notes": "Updated Makkah, Mishary (Standard + Fajr), and Omar Hisham Adhan audio; smart prayer-adaptive Adhan switching (auto-switches for Fajr, Ramadan & Jumu'ah).",
-  "publishedAt": "2026-12-18T11:12:47Z",
+  "version": "1.5.0",
+  "build": 1797606911,
+  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.5.0",
+  "checksum": "90cdad311b231e016d68ddfb2e97dc3291280201a555633108c0aa3eabf08304",
+  "notes": "Full-screen Adhan alerts (Unlocked & Lock Screen with ad banner slot), Silent-mode Adhan playback & custom Mosque icon, unified Settings page, refined Qibla yellow-to-green edge compass, and complete 8-language translations.",
+  "publishedAt": "2026-12-18T15:15:11Z",
   "minNativeVersion": "1.2.1"
 }
