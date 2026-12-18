@@ -1,8 +1,9 @@
 {
-  "version": "1.2.0",
-  "build": 6,
-  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.2.0",
-  "notes": "Custom launch loader, 3-step onboarding (8 languages with Arabic/Urdu RTL, permissions & Adhan voice picker), and cleaned Qibla screen without AR View.",
-  "publishedAt": "2026-12-18T08:28:00Z",
-  "minNativeVersion": "1.1.1"
+  "version": "1.2.1",
+  "build": 7,
+  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.2.1",
+  "checksum": "9b47427784e3c2ab6e028e309d5c36cfeb2485da28a0c97dd99f78808f065d36",
+  "notes": "Fixed Capgo v9 SHA-256 checksum verification for in-app OTA downloads and added full copyable error diagnostics.",
+  "publishedAt": "2026-12-18T08:48:00Z",
+  "minNativeVersion": "1.2.1"
 }
