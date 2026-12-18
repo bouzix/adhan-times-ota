@@ -1,9 +1,9 @@
 {
-  "version": "1.5.1",
-  "build": 1797608635,
-  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.5.1",
-  "checksum": "c84513971438edce6c5b4c8211754e4c3520967913607afe08f6b7c017fb2771",
-  "notes": "Cleaned Qibla compass (removed inner arrow & center hub for unobstructed Moroccan star and Kaaba rim).",
-  "publishedAt": "2026-12-18T15:43:55Z",
+  "version": "1.5.2",
+  "build": 1797610638,
+  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.5.2",
+  "checksum": "70aee6eeb1060fd626f0c1db4e64ef84514941a5b54c5b26b90e18db7e99050f",
+  "notes": "Full-width Home location header, animated sliding bottom-nav indicator with subtle overshoot, custom isometric Kaaba Qibla nav icon, and compact solid-gold double-triangle compass needle.",
+  "publishedAt": "2026-12-18T16:17:18Z",
   "minNativeVersion": "1.2.1"
 }
