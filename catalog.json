@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:18:25.801Z",
+  "updatedAt": "2026-12-18T11:12:47Z",
   "adhanVoices": [
     {
       "id": "makkah-classic",
@@ -9,17 +9,22 @@
       "style": "Haramain Classic",
       "durationLabel": "03:34",
       "file": "./assets/audio/adhan-makkah.mp3",
-      "builtin": true
+      "variants": {
+        "default": "./assets/audio/adhan-makkah.mp3"
+      }
     },
     {
       "id": "mishary-fajr",
-      "title": "Mishary Rashid Alafasy (Fajr)",
-      "shortLabel": "Mishary Alafasy (Maqam Hijaz)",
+      "title": "Mishary Rashid Alafasy",
+      "shortLabel": "Mishary Rashid Alafasy",
       "reciter": "Sheikh Mishary Rashid Alafasy",
-      "style": "Maqam Hijaz • Fajr",
+      "style": "Maqam Hijaz",
       "durationLabel": "04:15",
-      "file": "./assets/audio/adhan-mishary.mp3",
-      "builtin": true
+      "file": "./assets/audio/adhan-mishary-normal.mp3",
+      "variants": {
+        "default": "./assets/audio/adhan-mishary-normal.mp3",
+        "fajr": "./assets/audio/adhan-mishary.mp3"
+      }
     },
     {
       "id": "omar-hisham",
@@ -29,7 +34,9 @@
       "style": "Soulful Melodic",
       "durationLabel": "03:01",
       "file": "./assets/audio/adhan-omar.mp3",
-      "builtin": true
+      "variants": {
+        "default": "./assets/audio/adhan-omar.mp3"
+      }
     }
   ],
   "duas": [
@@ -42,8 +49,7 @@
       "translation": "O Allah, Lord of this perfect call and established prayer, grant Muhammad the intercession and favor, and raise him to the honored station You have promised him.",
       "reference": "Sahih al-Bukhari 614",
       "reciter": "",
-      "audioFile": "",
-      "builtin": true
+      "audioFile": ""
     },
     {
       "id": "dua-forgiveness",
@@ -54,8 +60,7 @@
       "translation": "Our Lord, give us in this world good and in the Hereafter good, and protect us from the punishment of the Fire.",
       "reference": "Surah Al-Baqarah 2:201",
       "reciter": "",
-      "audioFile": "",
-      "builtin": true
+      "audioFile": ""
     }
   ],
   "verses": [

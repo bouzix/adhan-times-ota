@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "build": 8,
-  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.3.0",
-  "checksum": "fcca18cde3e61852718297fbef9d4b1fcd44f45a01eff5bb1d2e80543a1ff217",
-  "notes": "Native Android/iOS GPS activation prompt, worldwide GPS reverse-geocoding and global city search, and live remote Adhan/Dua catalog sync.",
-  "publishedAt": "2026-12-18T09:26:00Z",
-  "minNativeVersion": "1.3.0"
+  "version": "1.4.0",
+  "build": 1797592367,
+  "url": "https://raw.githubusercontent.com/bouzix/adhan-times-ota/main/dist.zip?v=1.4.0",
+  "checksum": "a3c51a9db338f9e246546228814633f4af5e138dc7451c6b35f633efdecacd6e",
+  "notes": "Updated Makkah, Mishary (Standard + Fajr), and Omar Hisham Adhan audio; smart prayer-adaptive Adhan switching (auto-switches for Fajr, Ramadan & Jumu'ah).",
+  "publishedAt": "2026-12-18T11:12:47Z",
+  "minNativeVersion": "1.2.1"
 }
